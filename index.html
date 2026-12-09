@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Z — Premium Streetwear</title>
+<meta name="description" content="Z is a dark, modern streetwear brand built for those who refuse to blend in. Explore the collection." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Z — Premium Streetwear" />
+<meta property="og:description" content="Z is a dark, modern streetwear brand built for those who refuse to blend in. Explore the collection." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/hero/hero-poster.webp" />
+
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/logo/z-logo.png" alt="" class="loader-logo" />
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#top" class="nav-logo" aria-label="Z Home">
+      <img src="assets/logo/z-logo.png" alt="Z logo" width="42" height="27" />
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#top">HOME</a>
+      <a href="#collection">COLLECTION</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart" aria-expanded="false" aria-controls="cartDrawer">
+        <svg class="cart-icon" width="21" height="22" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M5.25 6.417V5.5C5.25 3.015 7.63 1 10.5 1s5.25 2.015 5.25 4.5v.917M2.917 6.417h15.166l.917 13.416a1.167 1.167 0 0 1-1.164 1.25H3.164A1.167 1.167 0 0 1 2 19.833l.917-13.416Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+      <a class="nav-order btn btn-outline" id="navOrderBtn" href="#" target="_blank" rel="noopener">ORDER NOW</a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-menu-links" aria-label="Mobile navigation">
+    <a href="#top">HOME</a>
+    <a href="#collection">COLLECTION</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+    <button class="btn btn-outline mobile-cart-btn" id="mobileCartBtn">
+      <svg class="cart-icon" width="19" height="20" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M5.25 6.417V5.5C5.25 3.015 7.63 1 10.5 1s5.25 2.015 5.25 4.5v.917M2.917 6.417h15.166l.917 13.416a1.167 1.167 0 0 1-1.164 1.25H3.164A1.167 1.167 0 0 1 2 19.833l.917-13.416Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span id="mobileCartCount">0</span>
+    </button>
+    <a href="#" id="mobileOrderBtn" class="btn btn-outline" target="_blank" rel="noopener">ORDER NOW</a>
+  </nav>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <video
+      id="heroVideo"
+      class="hero-video"
+      poster="assets/hero/hero-poster.webp"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+    >
+      <source src="assets/hero/hero.webm" type="video/webm" />
+      <source src="assets/hero/hero.mp4" type="video/mp4" />
+    </video>
+    <img
+      class="hero-fallback-img"
+      src="assets/hero/hero-poster.webp"
+      alt="Z streetwear campaign visual"
+      fetchpriority="high"
+    />
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <span class="hero-kicker reveal-up">Z</span>
+    <h1 class="hero-headline reveal-up">BEYOND THE<br />ORDINARY</h1>
+    <p class="hero-sub reveal-up">DISTORT THE STANDARD.</p>
+    <div class="hero-actions reveal-up">
+      <a href="#collection" class="btn btn-solid" id="exploreBtn">EXPLORE COLLECTION <span class="arrow">→</span></a>
+      <a href="#" class="btn btn-outline" id="heroOrderBtn" target="_blank" rel="noopener">ORDER NOW <span class="arrow">→</span></a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span></span>
+  </div>
+</section>
+
+<!-- BRAND STATEMENT -->
+<section class="brand-statement" id="brandStatement">
+  <div class="brand-statement-bg">
+    <img src="assets/editorial/campaign-walk.webp" alt="" role="presentation" loading="lazy" />
+  </div>
+  <div class="brand-statement-inner">
+    <p class="bs-eyebrow reveal-up">Z / MANIFESTO</p>
+    <h2 class="bs-text">
+      <span class="reveal-up">DISTORT</span>
+      <span class="reveal-up">THE STANDARD.</span>
+      <span class="reveal-up bs-sub">WEAR THE DIFFERENCE.</span>
+    </h2>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection" id="collection">
+  <div class="section-head">
+    <h2 class="reveal-up">THE COLLECTION</h2>
+    <p class="reveal-up">10 PIECES. ONE ATTITUDE.</p>
+  </div>
+
+  <div class="product-grid" id="productGrid"><!-- injected by JS --></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-number reveal-up">01 / IDENTITY</div>
+    <div class="about-content">
+      <h2 class="reveal-up">ABOUT Z</h2>
+      <p class="reveal-up">Z is a streetwear concept built around individuality, contrast and movement. We create pieces for those who refuse to blend in.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <h2 class="reveal-up">READY TO<br />STAND OUT?</h2>
+  <a href="#" class="btn btn-solid btn-large reveal-up" id="finalCtaBtn" target="_blank" rel="noopener">ORDER NOW <span class="arrow">→</span></a>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 class="reveal-up">GET IN TOUCH</h2>
+  <p class="reveal-up">For orders, questions &amp; collaborations.</p>
+  <p class="contact-number reveal-up">01067723294</p>
+  <div class="contact-actions reveal-up">
+    <a href="#" id="contactWhatsapp" class="btn btn-solid" target="_blank" rel="noopener">WHATSAPP</a>
+    <a href="https://www.instagram.com/zeyvd_ragab" id="contactInstagram" class="btn btn-outline" target="_blank" rel="noopener">INSTAGRAM</a>
+  </div>
+
+  <div class="payment-methods reveal-up">
+    <span class="payment-methods-label">WE ACCEPT</span>
+    <div class="payment-methods-list">
+      <span class="payment-pill">Cash on Delivery</span>
+      <span class="payment-pill">InstaPay</span>
+      <span class="payment-pill">Vodafone Cash</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <a href="#top" class="footer-logo">
+      <img src="assets/logo/z-logo.png" alt="Z logo" width="50" height="32" />
+    </a>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#top">HOME</a>
+      <a href="#collection">COLLECTION</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="footer-social">
+      <a href="https://www.instagram.com/zeyvd_ragab" target="_blank" rel="noopener" aria-label="Z on Instagram">INSTAGRAM</a>
+      <a href="#" id="footerWhatsapp" target="_blank" rel="noopener" aria-label="Message Z on WhatsApp">WHATSAPP</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Designed &amp; Developed by ZEYAD RAGAB © 2026</p>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+    <button class="modal-close" id="modalCloseBtn" aria-label="Close product details">×</button>
+    <div class="modal-image">
+      <img id="modalImage" src="" alt="" />
+    </div>
+    <div class="modal-details">
+      <span class="modal-number" id="modalNumber"></span>
+      <h3 id="modalProductName"></h3>
+      <p class="modal-price" id="modalPrice"></p>
+      <p class="modal-description">A statement piece designed for those who move differently.</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="modalAddToBagBtn">ADD TO BAG</button>
+        <a href="#" class="btn btn-solid" id="modalOrderBtn" target="_blank" rel="noopener">ORDER NOW <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+    <div class="cart-header">
+      <h3>YOUR BAG</h3>
+      <button class="cart-close" id="cartCloseBtn" aria-label="Close bag">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- injected by JS -->
+    </div>
+
+    <div class="cart-empty" id="cartEmpty">
+      <p>Your bag is empty.</p>
+      <a href="#collection" class="btn btn-outline" id="cartEmptyBrowseBtn">BROWSE COLLECTION</a>
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>TOTAL</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <a href="#" class="btn btn-solid btn-large" id="cartCheckoutBtn" target="_blank" rel="noopener">
+        CHECKOUT VIA WHATSAPP <span class="arrow">→</span>
+      </a>
+    </div>
+  </aside>
+</div>
+
+<script src="products.js"></script>
+<script src="site.js"></script>
+<script src="cart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
